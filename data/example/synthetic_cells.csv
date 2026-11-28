@@ -1,0 +1,5 @@
+"cell_id","population","longitude","latitude","native_cell"
+"cell_1",8e+05,-75.125,40.125,"native_1"
+"cell_2",1600000,-74.875,40.375,"native_1"
+"cell_3",2400000,100.125,13.625,"native_2"
+"cell_4",3200000,100.375,13.875,"native_2"

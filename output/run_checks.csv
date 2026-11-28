@@ -1,0 +1,6 @@
+"check","pass"
+"four_surface_models_present",TRUE
+"all_surface_grids_complete",TRUE
+"temperature_preprocessing_checks_pass",TRUE
+"all_metrics_finite",TRUE
+"all_expected_outputs_created",TRUE

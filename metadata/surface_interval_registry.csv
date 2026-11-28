@@ -1,0 +1,5 @@
+"model","interval_level","interval_type","construction"
+"Model 1.1 (MCC)",0.95,"Pointwise Wald confidence interval","Coefficient-covariance propagation on the log-RR scale; bounds are exp(log_rr +/- qnorm(0.975) * SE)."
+"Model 1.2 (LA)",0.95,"Pointwise Wald confidence interval","Coefficient-covariance propagation on the log-RR scale; bounds are exp(log_rr +/- qnorm(0.975) * SE)."
+"Model 2",0.95,"Pointwise Wald confidence interval","Coefficient-covariance propagation on the log-RR scale; bounds are exp(log_rr +/- qnorm(0.975) * SE)."
+"Model 3",0.95,"Pointwise cluster-bootstrap uncertainty interval","2.5th and 97.5th percentiles across 500 frozen Model 3 ERF draws; each draw is referenced to the point-estimate MMT of its climate slice."

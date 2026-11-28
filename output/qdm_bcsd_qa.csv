@@ -1,0 +1,4 @@
+"check","value","threshold","pass"
+"historical_native_grid_closure_c",3.5527136788005e-15,1e-08,TRUE
+"hist_nat_native_grid_closure_c",3.5527136788005e-15,1e-08,TRUE
+"all_temperatures_finite",1,1,TRUE
